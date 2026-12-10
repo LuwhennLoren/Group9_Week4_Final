@@ -1,0 +1,28 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Secrets and local config (never share)
+.env
+.env.*
+!.env.example
+!backend/.env.example
+backend/config/settings_local.py
+
+# Private and uploaded files
+backend/private_media/
+backend/media/
+staticfiles/
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Do NOT ignore: backend/db.sqlite3 (included in the handover)
