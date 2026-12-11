@@ -36,6 +36,7 @@ HOW TO RUN IT (3 STEPS, using Command Prompt):
    (The installs in steps 1 and 2 are only needed the first time.)
 
 LOGIN ACCOUNTS (sample data only, not real people):
+Use these ready-made accounts to access the system. Registering a new account needs an email verification code, which does not arrive in an inbox in this copy.
 
 -Admin / Guard
    Email:    ramon.delacruz.cpms@gmail.com
